@@ -63,3 +63,5 @@ article h1{overflow-wrap:anywhere}.copy{margin:30px 0}.copy p{margin:1.1em 0}
 }
 @media(max-width:430px){.logo{font-size:18px}nav{gap:10px}.lang{padding-left:9px}header{gap:6px}.portrait h1{font-size:11vw}}
 @media print{body{background:white;color:black}header,footer,.paging,.filters,.portrait:before,.hero:before{display:none}.copy a,.meta,time,.note,.notes{color:inherit}}
+.copy .katex-display{overflow-x:auto;overflow-y:hidden;padding:.35em 0}
+.copy .katex .katex-mathml math{padding:0}

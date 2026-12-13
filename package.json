@@ -1,0 +1,21 @@
+{
+  "name": "fabiomaia-blog",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "new": "node post.mjs new",
+    "ready": "node post.mjs ready"
+  },
+  "dependencies": {
+    "katex": "0.18.10",
+    "marked": "17.0.5",
+    "marked-katex-extension": "5.1.13",
+    "yaml": "2.9.1"
+  }
+}

@@ -1,21 +1,55 @@
 # Fabio Maia · successive approximations of reality
 
-Open [Home](public/index.html) or [Início](public/pt/index.html) locally. The public directory contains the whole website. No server, external fonts or runtime packages are needed. The only browser script filters the archive by topic.
+Write on the **site-source** branch. A push to this branch runs tests, builds static pages, and deploys the public directory through GitHub Actions. The master branch is a historical snapshot. No manual copying is required.
 
-## Editing
+## Write a post
 
-Use Node.js 22 or newer and run `node build.mjs` in this directory. The bundled Markdown parser is Marked 17.0.5, with its license in vendor. The build overwrites generated pages in public. Use a fresh output folder for a release if you have removed or renamed an essay.
+Use Node 24 and run `npm ci --ignore-scripts` once after cloning the branch. In this checkout dependencies are already installed.
 
-- Edit about.en.md and about.pt.md for the biography. Both are proposed copy.
-- For a new essay, copy a folder in content and give it a unique lowercase URL slug. Update the two titles, ISO date, shared tag and localized topic in meta.json. Remove the legacyGuid, published, category and translation fields unless applicable. Write en.md and pt.md. Both versions are required by this build.
-- For notes use `[^key]` in the text and a single line `[^key]: Note text` below it. Use a distinct key for each note. For equations, put native MathML directly in trusted Markdown, for example `<math display="block"><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></math>`.
-- Reference images as `![Description](assets/name.jpg)`. Put the file in assets. Relative links between essays use the slug followed by .html in both languages.
+```sh
+npm run new -- nature-of-time en
+npm run dev
+```
 
-## Migration and release
+Open [the preview](http://127.0.0.1:4173/) and edit `drafts/nature-of-time.en.md`. The browser updates on save. Stop with Ctrl+C. Use `pt` for Brazilian Portuguese. Drafts stay local, so keep a separate backup. Files under assets are always published. Keep private images outside assets until ready.
 
-The two dated posts and Bitcoin photo came from [fwmm/fwmm.github.io](https://github.com/fwmm/fwmm.github.io) at revision 2da8ce5d41c94c013ee307f1dea00f48ddcc77a3. The Portuguese prose is original. Hidden comments were excluded and the image link was localized. The English essays are new translations. The 2016 translation shortens a technical passage. The old drafts and undated Jekyll welcome file are excluded.
+```markdown
+---
+title: "How long is now?"
+date: 2026-12-13
+topic: Philosophy
+tag: philosophy
+---
 
-1. Review the translations and About copy, then check the site in desktop and mobile browsers. Historical outbound references are retained and may have expired.
-2. Keep the original repository and its current revision for rollback. Preview a separate build before changing hosting. Compare the legacy redirects with actual published URLs. The aliases cover dated and category-based Jekyll paths, including variants for punctuation in the 2018 categories.
-3. Deploy only the contents of public to the static host after approval. The current canonical domain and CNAME use www.fabiomaia.org from the original configuration. If the domain changes, update both values in build.mjs. English is at the root and Brazilian Portuguese is under /pt/. The Portuguese feed is at /feed.xml and /pt/feed.xml with the original item IDs. English uses /feed-en.xml.
-4. Check both domain variants, HTTPS, legacy paths, RSS and language links on the host. Roll back to the previous deployment if needed.
+Write the opening here. An inline expression looks like $E=mc^2$.
+
+$$
+\int_0^1 x^2 \, dx = \frac13
+$$
+
+A question worth revisiting.[^time]
+
+[^time]: A short note with a [link](https://www.fabiomaia.org/).
+```
+
+Use a lowercase URL slug with hyphens. Quote titles that contain punctuation. Dates determine archive order only. Future dates do not delay publication. Use one-line footnote definitions with unique names. Escape literal dollar signs with a backslash. KaTeX renders supported LaTeX expressions at build time. Use `![Description](assets/photo.jpg)` for images.
+
+## Publish
+
+Check the date and run these commands from the checkout.
+
+```sh
+npm run ready -- nature-of-time en
+npm test && npm run build
+git add content/nature-of-time.en.md
+git commit -m "Publish How long is now?"
+git push
+```
+
+Stage any associated images with the article. Follow the [deployment](https://github.com/fwmm/fwmm.github.io/actions) and check the [site](https://www.fabiomaia.org/). A failed build leaves the previous deployment in place. To roll back, revert the relevant commit on site-source and push the revert.
+
+You can also write directly in `content/slug.en.md` or `content/slug.pt.md`. Both archives list the essay. Each feed contains only its own language. Use the same slug, date and tag for a translation and localize the title and topic. A missing translation sends the language switch to the other archive. A file in content with `draft: true` is excluded from the site but remains visible in the public Git repository. Never commit confidential material.
+
+## Existing content
+
+The two migrated posts retain their original folder layout and legacy links. Edit their Markdown and meta.json in place. The Portuguese RSS feed keeps its historic identifiers at /feed.xml. English uses /feed-en.xml. Edit about.en.md and about.pt.md for the biography. Preserve the www.fabiomaia.org custom domain and HTTPS setting in Pages.

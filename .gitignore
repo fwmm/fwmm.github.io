@@ -1,0 +1,7 @@
+node_modules/
+public/
+.preview/
+drafts/
+.DS_Store
+.env*
+.test-*/
