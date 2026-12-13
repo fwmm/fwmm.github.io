@@ -1,9 +1,3 @@
----
-layout: post
-title:  "O Monstro Físico Embaixo da Cama de Abstrações"
-date:   2016-11-14 12:35:02 -0300
-categories: systems engineering
----
 Em tempos de Aprendizagem de Máquina, Tudo como Serviço, Computação em Nuvem e Realidade Aumentada, entre outras maravilhas, é fácil perdermos de vista o fato de que essas tecnologias sofisticadas **são apenas o cume de uma enorme montanha de abstrações** construídas ao longo de quase dois séculos de ciência e engenharia. Como disse Arthur C. Clarke, naquela que ficou conhecida como a [Terceira Lei de Clarke](https://en.wikipedia.org/wiki/Clarke%27s_three_laws) e que já virou clichê nerd (perdão  por repeti-lo aqui), "qualquer tecnologia suficientemente avançada é indistinguível de mágica".
 
 O ponto chave aqui é que não estamos falando do processo de substituição de velhas abstrações por novas (também essencial e que ocorre em paralelo), mas do _empilhamento_ de camadas de abstração de nível mais alto sobre aquelas de nível mais baixo para construção (ou explicação) de sistemas (e sistemas de sistemas) cada vez mais complexos. Assim, os fenômenos eletromagnéticos naturais são abstraídos nas equações de Maxwell, que são abstraídas em redes de elementos ideais (circuitos elétricos), que são abstraídas em portas lógicas e registradores, que são abstraídos em processadores e memórias, que por sua vez são abstraídos em linguagens de programação e sistemas operacionais e assim por diante até, finalmente, chegarmos em [Google Cloud ML](https://cloud.google.com/ml/), Internet das Coisas e Pokemón Go. Abracadabra!

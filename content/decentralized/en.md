@@ -1,0 +1,28 @@
+![Bitcoin](assets/bitcoin-3089728_1920.jpg)
+
+In Brazil and around the world, popular imagination and the mass media have been preoccupied with cryptocurrencies as financial investments. So depending on whom you ask, the whole phenomenon is either a magical way to make easy money, an enormous speculative bubble about to burst, or simply a pyramid scheme designed to fleece the unwary.
+
+The truth is that if you’re talking about a particular cryptocurrency at a particular moment in time, all of the above can be true. People who put money into the right cryptocurrencies in early 2017 saw returns beyond those of any other asset on the market, and beyond [any reasonable expectation][1]. And that’s to say nothing of the Bitcoin pioneers who had the faith and the nerves to hold on for several years. They literally [became millionaires on tiny investments][2]. Practically financial magic.
+
+On the other hand, Bitcoin lost two thirds of its value in the first few weeks of 2018, falling below $7,000 after reaching nearly $20,000 in mid-December 2017. As I write, it’s hovering around $10,000. Many see this as the end of the “euphoria” phase of a speculative bubble and the first signs of the “distress” phase (see [The Economist][3]).
+
+Things look even worse when we turn to so-called *Initial Coin Offerings* (ICOs). In principle, an ICO gives a start-up a way to raise money outside the traditional venture capital circuit. The central idea is that individual investors can buy in advance some quantity of a new cryptocurrency or digital *token* that will power a future application or innovative service. That purchase, made with conventional money or an established cryptocurrency (bitcoin is by far the most common), finances the development of the application or service itself. If it succeeds, it generates demand for its token, driving up the value of the token and therefore of the original investment.
+
+In practice, ICOs have proved fertile ground for scams and fraud. The reasons are both old and new. Take the pursuit of easy money, add the novelty of the idea and the complexity of the technology, and you have something very hard for would-be investors to understand. Add the fact that ICOs offer entrepreneurs and swindlers alike a way around the rigorous, regulated process of raising venture capital through funds and banks, and you have a tremendous opportunity for [fraud almost indistinguishable from legitimate projects][4].
+
+Wild volatility, the familiar symptoms of a bubble and rampant fraud have earned cryptocurrencies fierce opposition and criticism, particularly among traditional investors and economists, including international stars like [Joseph Stiglitz][5], [Robert Shiller][6] and [Nouriel Roubini][7]. Unlike some of the more passionate advocates of what’s known as *cryptoeconomics*, I think many of these criticisms are pertinent and deserve attention. They generally concern the economics and politics of these systems, which matter at least as much as the technology to their long-term survival and growth.
+
+At the same time, the most eloquent critics of cryptoeconomic systems all overlook, deliberately or otherwise, the fact that these systems tackle real problems that affect billions of people and whose solutions would have obvious, substantial value. There’s the most obvious one, of course. Fast, inexpensive, unrestricted money transfers without intermediaries **between any two people, regardless of where they are or what nationality they hold**. (An aside. I’m aware that depending on your political convictions, you might consider that more of a problem than a solution. The point is that a considerable number of people around the world apparently feel otherwise.)
+
+But *virtual cash* is just the tip of the iceberg of problems we might solve or mitigate if we can find a workable solution to the fundamental problem of **reaching consensus in a decentralized way, without having to trust a central authority to determine the truth about transactions between peers**. This is the underlying problem the cryptoeconomic paradigm takes on. In information security, and more specifically in cryptography, the need for a third party to verify every transaction is known as the [*trusted third party*][8] problem. A trusted third party is an obvious [single point of potential failure, attack and abuse][9], hence the considerable interest in decentralized solutions to consensus. It’s also an extraordinarily difficult sociotechnical problem. In future posts we’ll explore the potential impact of effective decentralized consensus mechanisms on the Internet, the physical world and society as a whole, and how Bitcoin and other cryptoeconomic systems are trying to solve this formidable problem.
+
+
+[1]: https://qz.com/1169000/ripple-was-the-best-performing-cryptocurrency-of-2017-beating-bitcoin/
+[2]: https://www.cnbc.com/2018/01/24/19-year-old-bitcoin-millionaire-offers-crucial-investing-advice.html
+[3]: https://www.economist.com/blogs/buttonwood/2018/01/tales-crypto-1
+[4]: https://www.wired.com/story/cryptocurrency-scams-ico-trolling/
+[5]: https://www.bloomberg.com/news/articles/2017-11-29/bitcoin-ought-to-be-outlawed-nobel-prize-winner-stiglitz-says-jal10hxd
+[6]: https://www.cnbc.com/2018/01/19/bitcoin-likely-to-totally-collapse-nobel-laureate-robert-shiller-says.html
+[7]: https://www.bloomberg.com/news/articles/2018-02-02/roubini-says-bitcoin-is-the-biggest-bubble-in-human-history
+[8]: https://en.wikipedia.org/wiki/Trusted_third_party
+[9]: https://www.pcworld.com/article/2048268/schneier-on-nsas-encryption-defeating-efforts-trust-no-one.html

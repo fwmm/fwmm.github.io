@@ -1,18 +1,4 @@
----
-layout: post
-title: "Será A Revolução Encriptada?"
-date: 2018-02-19 12:00:00 -0300
-categories: technology, law, economics, politics
----
-<!---
-bitcoin and distributed consensus
-
-trusted 3rd pties
-cryptography
-e2e encryption
-distributed ledger technologies
--->
-![Pic1](http://www.fabiomaia.org/assets/bitcoin-3089728_1920.jpg)
+![Bitcoin](assets/bitcoin-3089728_1920.jpg)
 
 
 A imaginação popular e a mídia de massa, não apenas no Brasil, mas em todo o mundo, têm se concentrado majoritariamente nos aspectos de investimento financeiro das criptomoedas. Por esse motivo, a depender de com quem você fale, o fenômeno ora é visto como um jeito mágico de ganhar dinheiro fácil, ora como uma gigantesca bolha especulativa prestes a estourar, ou simplesmente como um esquema fraudulento de pirâmide financeira para roubar os incautos.
@@ -30,25 +16,3 @@ A volatilidade absurda, os sintomas típicos de bolha e a convivência com fraud
 Ao mesmo tempo, todos os críticos mais eloquentes dos sistemas criptoeconômicos ignoram completamente (de forma intencional ou não) o fato de que eles atacam problemas reais, que afetam a vida de bilhões de pessoas e cujas soluções teriam valor significativo e evidente. Entre esses problemas está, claro, o mais óbvio: Transferências monetárias rápidas, baratas, livres e sem intermediários **entre indivíduos quaisquer, independente de sua localização geográfica e de sua nacionalidade** (nota lateral: Estou ciente de que, a depender das suas convicções políticas, isso pode ser considerado mais um problema do que uma solução, mas o ponto é que uma quantidade significativa de pessoas no mundo aparentemente pensa o contrário).
 
 Mas dinheiro virtual "em espécie" (*virtual cash*) é apenas a ponta do iceberg de problemas que podem ser resolvidos ou mitigados, caso se encontre uma solução viável para o problema essencial do **estabelecimento de consensos de forma descentralizada, sem necessidade de confiar em uma entidade central para determinar a verdade sobre transações entre pares** (o meta-problema essencial atacado pelo paradigma da criptoeconomia). Em segurança da informação, e mais especificamente em criptografia, a necessidade de uma entidade terceira verificadora de todas as transações é conhecida como o problema do [*terceiro confiável*](https://en.wikipedia.org/wiki/Trusted_third_party) (*trusted third party*). Terceiros confiáveis são um óbvio [ponto central de falhas, ataques e abusos potenciais](https://www.pcworld.com/article/2048268/schneier-on-nsas-encryption-defeating-efforts-trust-no-one.html), daí o grande interesse por soluções de consenso descentralizadas. Ao mesmo tempo, trata-se de um problema sócio-técnico extremamente difícil. Em postagens futuras vamos explorar o impacto potencial que mecanismos efetivos de consenso descentralizado podem ter na Internet, no mundo físico e na sociedade como um todo e como o Bitcoin e outros sistemas criptoeconômicos estão tentando resolver esse problema formidável.
-
-<!---
-problema do monopólio das plataformas (censura, manipulação, privacidade, winner-takes-all)
-bancarização das massas
-reserva de valor em economias instáveis (venezuela)
-proteção contra governos autoritários (unstoppable apps, including money)
-micropagamentos (digital cash)
-remittance
-IoT and the access economy
-votação transparente e "incorruptível" (e muito mais barata)
-prediction markets
-infra single points of failure
-registro de propriedade
-contratos automatizados, "reificados"
-autenticidade de objetos/artefatos
-identidade digital
-reputação resistente a fraude
-
-*cost of trust*
-*value transactions without trust*
-*transferring or holding value without permission*
--->
